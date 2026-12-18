@@ -1,0 +1,2 @@
+createvitelatest-> used of create whole new project
+npm i - D vite -> used for to install vite dev depnedcy then add dev-vite in dev depnedcy then run the project
