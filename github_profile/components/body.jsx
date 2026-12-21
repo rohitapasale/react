@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useCallback, useEffect, useState } from "react";
 
 function Body()
 {
@@ -7,16 +7,25 @@ function Body()
     const [number,setnumber] = useState("10");
 
 
-    async function getproflies()
-    {
+    // async function getproflies()
+    // {
 
-        const count = Number(number);
+    //     const count = Number(number);
+    //     const respose = await fetch(`https://api.github.com/users?per_page=${count}`);
+    //     const result = await respose.json();
+    //     setprofiles(result);
+
+    // }
+
+
+    const getproflies = useCallback(async()=>
+    {
+          const count = Number(number);
         const respose = await fetch(`https://api.github.com/users?per_page=${count}`);
         const result = await respose.json();
         setprofiles(result);
 
-    }
-
+    },[number])
     
 
     useEffect(()=>
