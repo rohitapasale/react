@@ -1,32 +1,66 @@
-import { StrictMode, useState } from 'react'
+import { StrictMode, useState,memo } from 'react'
 import { createRoot } from 'react-dom/client'
 
 
 
-
-function Counter()
-{
-  const [count,setcount] = useState(0);
-
+function Child2() {
   
-  function increase()
-  {
-    setcount(count+1);
-  }
-  function decrease()
-  {
-    setcount(count-1);
-  }
-  return (
+
+  console.log("child 2 rendering ");
+  return(
     <>
-    <h1>count is {count}</h1>
-    <button onClick={increase}> increment {count}</button>
-    <button onClick={decrease}>decrease {count}</button>
+    <h2>
+      this is child component 2
+    </h2>
     </>
   )
 
+}
+ Child2 =memo(Child2);
 
+
+
+
+  const Child = memo(function Child()
+{
+  console.log("chid componet 1");
+  return(
+    <>
+  <h2>
+    child component
+  </h2>
+  <Child2/>
+  </>
+  
+)
+
+})
+
+
+function App()
+{
+
+  const [count,setcount] = useState(0);
+
+  return(<>
+  <Child/>
+  <div>
+    <h2> count {count} </h2>
+    <button onClick={()=>
+      {
+        setcount(count+1);
+      }
+    }>increament</button>
+
+
+  </div>
+
+
+
+  </>)
 }
 
+
+
 const root = createRoot(document.getElementById("root"));
-root.render(<Counter/>)
+root.render(<App/>)
