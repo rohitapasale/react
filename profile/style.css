@@ -1,0 +1,43 @@
+body{
+    margin:0;
+    box-sizing: border-box;
+}
+
+
+#list
+{
+    background-color: azure;
+    border: 3px black solid;
+    margin:20px;
+    height:250px;
+    width: 250px;
+    padding:20px;
+
+}
+p{
+    margin:20px
+}
+
+#heading{
+    margin:20px;
+   
+    position: relative;
+    top: -50px;
+    left: 80px;
+
+}
+#body{
+    display: flex;
+}
+
+#info{
+    display: flex;
+    padding: 10px;
+}
+
+.demo{
+    display: flex;
+    border: black 2px solid;
+    flex-direction: column;
+    padding:10px;
+}
