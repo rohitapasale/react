@@ -71,6 +71,7 @@ function Car()
 function App()
 {
     return(
+        <>
    <BrowserRouter>
    <nav>
     <Link to="/">home       </Link>
@@ -95,6 +96,10 @@ function App()
    </Route>
     </Routes>
    </BrowserRouter>
+   <footer>
+    this s footer presnet
+   </footer>
+   </>
     )
 
     

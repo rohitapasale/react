@@ -1,0 +1,28 @@
+body{
+    box-sizing: border-box;
+}
+
+#header{
+    background-color: rgb(255, 228, 196);
+    height:70px;
+     padding:20px;
+}
+
+.profiles{
+    margin-top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap:20px;
+}
+
+.cards{
+    border: 3px black solid;
+    height:200px;
+    width:150px;
+    padding: 10px;
+}
+img{
+    height:140px;
+    width: 140px;
+   
+}
